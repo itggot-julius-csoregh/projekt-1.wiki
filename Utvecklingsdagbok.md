@@ -1,7 +1,7 @@
 # 2018-1-19
 
 ## Vad har jag gjort idag?
-*Inget
+*Fixat gridsystemet ordentligt
 ## Vad har du lärt dig?
 inget...
 
