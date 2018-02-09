@@ -1,3 +1,13 @@
+# 2018-1-19
+
+## Vad har jag gjort idag?
+*Inget
+## Vad har du lärt dig?
+inget...
+
+## Vad ska du göra nästa lektion?
+Samma som sist
+
 # 2018-2-2
 
 ## Vad har jag gjort idag?
